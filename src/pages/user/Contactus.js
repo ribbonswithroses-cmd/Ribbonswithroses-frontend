@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import axios from "../../api/axios"; // baseURL must be your LIVE API url in production, not localhost
+import axios from "../../api/axios"; 
 import img from "../../assets/Contactbanner.jpg";
 import { FaFacebookF, FaInstagram, FaWhatsapp } from "react-icons/fa";
 
